@@ -1,45 +1,23 @@
-<div align="center">
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=maxiva11"><img src="https://www.gitskins.com/api/section/hero?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-hero-1" alt="Max Ivankovsky hero visual" /></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a2a1a&height=220&section=header&text=Max%20Ivankovsky&fontSize=55&fontColor=39FF14&fontAlignY=35&desc=Cybersecurity%20Engineer&descAlignY=55&descSize=22&descColor=7CFF7C&animation=fadeIn" />
+<p align="center">
+<img src="https://www.gitskins.com/api/section/chess?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-chess-2" alt="Max Ivankovsky chess visual" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=whoami;cybersecurity+engineer;probably+not+supposed+to+work" />
+<p align="center">
+<img src="https://www.gitskins.com/api/section/projects?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-projects-3" alt="Max Ivankovsky projects visual" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/max-ivankovsky/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/MAXIVA11)
+<p align="center">
+<img src="https://www.gitskins.com/api/section/stats?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-stats-4" alt="Max Ivankovsky stats visual" />
+</p>
 
-</div>
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-heatmap-5" alt="Max Ivankovsky heatmap visual" />
+</p>
 
-<img src="https://raw.githubusercontent.com/MAXIVA11/MAXIVA11/output/github-contribution-grid-snake.svg" width="100%" />
-
-<div align="center">
-
-![](https://skillicons.dev/icons?i=go,js,python,powershell,postgres,linux,git&theme=dark&perline=7)
-
-</div>
-
-<br>
-
-<div align="center">
-
-[![PulseTP](https://img.shields.io/github/stars/MAXIVA11/PulseTP?style=for-the-badge&logo=go&logoColor=39FF14&label=PulseTP&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/PulseTP)
-[![Auralscape](https://img.shields.io/github/stars/MAXIVA11/Auralscape?style=for-the-badge&logo=javascript&logoColor=39FF14&label=Auralscape&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/Auralscape)
-[![PingMeMaybe](https://img.shields.io/github/stars/MAXIVA11/PingMeMaybe?style=for-the-badge&logo=powershell&logoColor=39FF14&label=PingMeMaybe&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/PingMeMaybe)
-[![SecgresDB](https://img.shields.io/github/stars/MAXIVA11/SecgresDB?style=for-the-badge&logo=python&logoColor=39FF14&label=SecgresDB&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/SecgresDB)
-[![The_Cookie_Jar](https://img.shields.io/github/stars/MAXIVA11/The_Cookie_Jar?style=for-the-badge&logo=javascript&logoColor=39FF14&label=The_Cookie_Jar&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/The_Cookie_Jar)
-[![Xbox360Achievement](https://img.shields.io/github/stars/MAXIVA11/Xbox360Achievement?style=for-the-badge&logo=python&logoColor=39FF14&label=Xbox360Achievement&labelColor=0d1117&color=1a2a1a)](https://github.com/MAXIVA11/Xbox360Achievement)
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=MAXIVA11&theme=radical&hide_border=true&background=0d1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" />
-
-</div>
-
-<div align="center">
-
-`> connect --linkedin` [max-ivankovsky](https://www.linkedin.com/in/max-ivankovsky/)
-
-</div>
+<p align="center">
+<img src="https://www.gitskins.com/api/section/social?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-social-6" alt="Max Ivankovsky social visual" />
+</p>
