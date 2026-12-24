@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+<a href="https://cve.webcracy.ch/researcher/max-ivankovsky"><img src="./cve-credits.svg" alt="Max Ivankovsky CVE credits visual" /></a>
+</p>
+
+<p align="center">
 <img src="https://www.gitskins.com/api/section/heatmap?username=maxiva11&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204606865%3Fu%3D421d15625ed3894ca3a181fa237cbf477ca17ebd%26v%3D4&v=showcase-heatmap-5" alt="Max Ivankovsky heatmap visual" />
 </p>
 
